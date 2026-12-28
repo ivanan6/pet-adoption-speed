@@ -1,0 +1,16 @@
+# Data (download from Kaggle, see README), trained models and logs
+Data/
+MyData/
+myData/
+models/
+runs/
+*.pth
+
+# Environments and caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# IDE / OS
+.idea/
+.DS_Store
